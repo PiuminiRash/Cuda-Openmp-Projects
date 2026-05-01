@@ -1,0 +1,7 @@
+hello : 5
+world : 2
+cuda : 1
+helloo : 2
+helooo : 1
+pthread : 1
+computing : 1

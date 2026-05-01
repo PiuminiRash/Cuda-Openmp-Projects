@@ -1,0 +1,57 @@
+
+==============================
+Matrix Pair 1
+==============================
+
+Addition - 2,2
+6,8
+10,12
+
+Subtraction - 2,2
+-4,-4
+-4,-4
+
+Element-wise Multiplication - 2,2
+5,12
+21,32
+
+Element-wise Division - 2,2
+0.20,0.33
+0.43,0.50
+
+Transpose A - 2,2
+1,3
+2,4
+
+Transpose B - 2,2
+5,7
+6,8
+
+Matrix Multiplication - 2,2
+19,22
+43,50
+
+==============================
+Matrix Pair 2
+==============================
+
+Addition cannot be done - different size
+
+Subtraction cannot be done - different size
+
+Element-wise multiplication cannot be done - different size
+
+Element-wise division cannot be done - different size
+
+Transpose A - 3,2
+1,4
+2,5
+3,6
+
+Transpose B - 2,3
+7,9,11
+8,10,12
+
+Matrix Multiplication - 2,2
+58,64
+139,154
