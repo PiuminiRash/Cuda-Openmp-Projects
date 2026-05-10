@@ -13,7 +13,6 @@ Each task processes data efficiently by dividing the workload across multiple th
 ```
 6CS005_Portfolio/
 ├── README.md
-│
 ├── Task1_Pthreads_WordCount/
 │   ├── data/
 │   │   └── input.txt
@@ -22,7 +21,6 @@ Each task processes data efficiently by dividing the workload across multiple th
 │   └── src/
 │       ├── word_count.c
 │       └── test.c
-│
 ├── Task2_OpenMP_Matrix/
 │   ├── data/
 │   │   └── matrices.txt
@@ -30,7 +28,6 @@ Each task processes data efficiently by dividing the workload across multiple th
 │   │   └── results.txt
 │   └── src/
 │       └── matrix_ops.c
-│
 ├── Task3_CUDA_PasswordCrack/
 │   ├── data/
 │   │   └── passwords.txt
@@ -38,18 +35,15 @@ Each task processes data efficiently by dividing the workload across multiple th
 │   │   └── decrypted.txt
 │   └── src/
 │       └── password_crack.cu
-│
 └── Task4_CUDA_Sobel/
     ├── images/
     │   ├── input/
     │   │   └── input.png
     │   └── output/
     │       └── sobel_output.png
-    │
     ├── include/
     │   ├── stb_image.h
     │   └── stb_image_write.h
-    │
     └── src/
         └── sobel.cu
 ```
